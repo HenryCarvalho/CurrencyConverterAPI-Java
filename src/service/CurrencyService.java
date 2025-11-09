@@ -52,8 +52,8 @@ public class CurrencyService {
         double rateBRL = rates.get("BRL");
         double rateCOP = rates.get("COP");
 
-        double result = 0;
-        String from = "", to = "";
+        double result;
+        String from, to;
 
         switch (option) {
             case 1:
@@ -85,8 +85,8 @@ public class CurrencyService {
                 return;
         }
 
-        System.out.printf("\n================== Resultado ===================\n");
+        System.out.println("\n================== Resultado ===================\n");
         System.out.printf("\nValor %.2f [%s] equivale a %.2f [%s]\n", amount, from, result, to);
-        System.out.printf("\n================================================\n");
+        System.out.println("\n================================================\n");
     }
 }
